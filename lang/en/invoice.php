@@ -1,0 +1,41 @@
+<?php
+
+return [
+    // PDF
+    'invoice'        => 'INVOICE',
+    'paid_stamp'     => 'PAID',
+    'issue_date'     => 'Issue Date',
+    'due_date'       => 'Due Date',
+    'currency'       => 'Currency',
+    'project'        => 'Project',
+    'billed_to'      => 'Billed To',
+    'payment_date'   => 'Payment Date',
+    'description'    => 'Description',
+    'quantity'       => 'Quantity',
+    'unit_price'     => 'Unit Price',
+    'subtotal'       => 'Subtotal',
+    'discount'       => 'Discount',
+    'retention'      => 'Tax Withholding (10%)',
+    'total'          => 'TOTAL',
+    'notes'          => 'Notes',
+    'terms'          => 'Terms & Conditions',
+    'generated_at'   => 'Generated on',
+    'status_draft'   => 'Draft',
+    'status_sent'    => 'Sent',
+    'status_paid'    => 'Paid',
+    'status_overdue' => 'Overdue',
+    'status_cancelled' => 'Cancelled',
+
+    // Email
+    'email_subject'      => 'New Invoice',
+    'email_greeting'     => 'Dear',
+    'email_intro'        => 'Please find attached the invoice for services rendered.',
+    'email_total'        => 'Amount due',
+    'email_due'          => 'Due date',
+    'email_invoice_label'=> 'Invoice',
+    'email_detail'       => 'Please review the attached PDF for the full invoice details.',
+    'email_contact'      => 'If you have any questions, please do not hesitate to contact us.',
+    'email_regards'      => 'Kind regards',
+    'email_footer'       => 'Thank you for your business.',
+    'email_automated'    => 'This is an automated email, please do not reply to this message.',
+];

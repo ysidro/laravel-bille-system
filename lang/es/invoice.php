@@ -1,0 +1,41 @@
+<?php
+
+return [
+    // PDF
+    'invoice'        => 'FACTURA',
+    'paid_stamp'     => 'PAGADO',
+    'issue_date'     => 'Fecha de Emisión',
+    'due_date'       => 'Fecha de Vencimiento',
+    'currency'       => 'Moneda',
+    'project'        => 'Proyecto',
+    'billed_to'      => 'Facturado a',
+    'payment_date'   => 'Fecha de Pago',
+    'description'    => 'Descripción',
+    'quantity'       => 'Cantidad',
+    'unit_price'     => 'Precio Unit.',
+    'subtotal'       => 'Subtotal',
+    'discount'       => 'Descuento',
+    'retention'      => 'Retención ISR (10%)',
+    'total'          => 'TOTAL',
+    'notes'          => 'Notas',
+    'terms'          => 'Términos y Condiciones',
+    'generated_at'   => 'Generado el',
+    'status_draft'   => 'Borrador',
+    'status_sent'    => 'Enviada',
+    'status_paid'    => 'Pagada',
+    'status_overdue' => 'Vencida',
+    'status_cancelled' => 'Cancelada',
+
+    // Email
+    'email_subject'      => 'Nueva Factura',
+    'email_greeting'     => 'Estimado/a',
+    'email_intro'        => 'Adjunto encontrará la factura correspondiente por los servicios prestados.',
+    'email_total'        => 'Total a pagar',
+    'email_due'          => 'Vence el',
+    'email_invoice_label'=> 'Factura',
+    'email_detail'       => 'Por favor revise el PDF adjunto para ver el detalle completo de la factura.',
+    'email_contact'      => 'Si tiene alguna pregunta, no dude en contactarnos.',
+    'email_regards'      => 'Atentamente',
+    'email_footer'       => 'Gracias por su preferencia.',
+    'email_automated'    => 'Este es un correo automático, por favor no responda a este mensaje.',
+];
